@@ -1,0 +1,1 @@
+ /Users/adriang/AndroidStudioProjects/practica/.dart_tool/flutter_build/80a0e9eb99405fa2fb0588397905a6cb/native_assets.yaml: 

@@ -1,0 +1,316 @@
+-- Merging decision tree log ---
+application
+INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:2:5-33:19
+INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+MERGED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/8f5acfd8d0e44700ed8ccd39500971ee/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/8f5acfd8d0e44700ed8ccd39500971ee/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/60106446219b5fd3710ecb6293b779f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/60106446219b5fd3710ecb6293b779f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:name
+		INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml
+manifest
+ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:1:1-45:12
+MERGED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:1:1-45:12
+INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml:1:1-7:12
+MERGED from [:flutter_windowmanager] /Users/adriang/AndroidStudioProjects/practica/build/flutter_windowmanager/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:path_provider_android] /Users/adriang/AndroidStudioProjects/practica/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [:shared_preferences_android] /Users/adriang/AndroidStudioProjects/practica/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.preference:preference:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/5c3d3733f8923c950c7b3f63142c6c50/transformed/preference-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/90429bf41e4bbbbf65792712669aee82/transformed/appcompat-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/adriang/.gradle/caches/8.9/transforms/275c7f594d53aa1e01ffc112bad0ce30/transformed/fragment-ktx-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/adriang/.gradle/caches/8.9/transforms/f668b221a1963e922b01f663bc6e74ad/transformed/fragment-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/a3b3105bff8e3457cbdb3c97d0a968eb/transformed/recyclerview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/4537d429cf083286d1cff7668e11c7cf/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/3e699c2f5141842fde45ca471fd79844/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.window:window-java:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/b7606ac2e73c48fc3c762c99ca373c62/transformed/window-java-1.2.0/AndroidManifest.xml:17:1-21:12
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/adriang/.gradle/caches/8.9/transforms/1d18788df5e7c829dcc4049cf598cc90/transformed/activity-ktx-1.8.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.8.1] /Users/adriang/.gradle/caches/8.9/transforms/ddee483093d25ba0d410041303b2c569/transformed/activity-1.8.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/9ccafaeac6b36aa5e2a5a01ddc0bd909/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/2eca278f019a72efa3674d7c42675457/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/4bd07934e222d78df9822a369c9df895/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/4ad9e3da96ff72bf5853c69af2aa6cd4/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/43bbd090060a7f8c6d358c8ee4596ee4/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/643d5eaa8c069f9d743ad705251ae0c9/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/77ac21cc579e0140d8e3818ccf9d32ec/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/a4afeb7eb332d4292740b95bb8f55292/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/76654c40842aabab124dad7d095f51c4/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/a745b23fd5485bd33aca0fa59d4e9a32/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/e21effe04864157a4313f6e0f1851d80/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/218563cf92c0f887f5e3204f4463239e/transformed/appcompat-resources-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/8beb512a5cf9dfdcb5d3cc4ffc417ec6/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/28e6cff162a49dc1b09fda58fda7f021/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/fee7d4851204f2b3ac54e7ea70cf24f3/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.4.1] /Users/adriang/.gradle/caches/8.9/transforms/25fbfa8fc37fb02d5f451fbb18fc041a/transformed/transition-1.4.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/317458b1e52f2a86a290a3f9baa35f67/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/6bf28d543032f2701e73610284063062/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/28f7371a898b8ccedfa6d20fade2b739/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/6c35dccb1d7aa3b91ba4410312aed6ab/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/8a09d3037748ac02a92cec8b23e22054/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/5287a1947e1d61490800ba56f0b8823e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/76c61073df492809e5a6d8a60605817d/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/8f5acfd8d0e44700ed8ccd39500971ee/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/972d6bc77c680f138144151ff787c9f7/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/a796c2cf61e7737f6edfd768f1a9ec4e/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/4323f0bd2b5c8b58a612b146814cc29e/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/15f03405889fc1cddb4c609915e182ef/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/adriang/.gradle/caches/8.9/transforms/854c77f765a900cf5f899093ca1feee9/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/60106446219b5fd3710ecb6293b779f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/f0768d185743e2a6f48f16160d79234c/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/c6b92813cf29473dcbd8de2b44ea045a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/be13fab6fd63c11d41811b1c23b4d631/transformed/core-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/07518e242617a75b5f08e2a40db8758a/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/e19d9327f140d8ab3287117d572f2929/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/a49581413201983ea371b4dd5a907e31/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/adriang/.gradle/caches/8.9/transforms/7c0d445bec9053ddc281d44a6160dd5b/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:1:11-69
+queries
+ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:39:5-44:15
+intent#action:name:android.intent.action.PROCESS_TEXT+data:mimeType:text/plain
+ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:40:9-43:18
+action#android.intent.action.PROCESS_TEXT
+ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:41:13-72
+	android:name
+		ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:41:21-70
+data
+ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:42:13-50
+	android:mimeType
+		ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/main/AndroidManifest.xml:42:19-48
+uses-permission#android.permission.INTERNET
+ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml:6:5-66
+	android:name
+		ADDED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml:6:22-64
+uses-sdk
+INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+MERGED from [:flutter_windowmanager] /Users/adriang/AndroidStudioProjects/practica/build/flutter_windowmanager/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:flutter_windowmanager] /Users/adriang/AndroidStudioProjects/practica/build/flutter_windowmanager/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] /Users/adriang/AndroidStudioProjects/practica/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:path_provider_android] /Users/adriang/AndroidStudioProjects/practica/build/path_provider_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] /Users/adriang/AndroidStudioProjects/practica/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [:shared_preferences_android] /Users/adriang/AndroidStudioProjects/practica/build/shared_preferences_android/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:5:5-44
+MERGED from [androidx.preference:preference:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/5c3d3733f8923c950c7b3f63142c6c50/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.preference:preference:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/5c3d3733f8923c950c7b3f63142c6c50/transformed/preference-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/90429bf41e4bbbbf65792712669aee82/transformed/appcompat-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/90429bf41e4bbbbf65792712669aee82/transformed/appcompat-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/adriang/.gradle/caches/8.9/transforms/275c7f594d53aa1e01ffc112bad0ce30/transformed/fragment-ktx-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.7.1] /Users/adriang/.gradle/caches/8.9/transforms/275c7f594d53aa1e01ffc112bad0ce30/transformed/fragment-ktx-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/adriang/.gradle/caches/8.9/transforms/f668b221a1963e922b01f663bc6e74ad/transformed/fragment-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.7.1] /Users/adriang/.gradle/caches/8.9/transforms/f668b221a1963e922b01f663bc6e74ad/transformed/fragment-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/a3b3105bff8e3457cbdb3c97d0a968eb/transformed/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/a3b3105bff8e3457cbdb3c97d0a968eb/transformed/recyclerview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/4537d429cf083286d1cff7668e11c7cf/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/4537d429cf083286d1cff7668e11c7cf/transformed/legacy-support-core-ui-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/3e699c2f5141842fde45ca471fd79844/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/3e699c2f5141842fde45ca471fd79844/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window-java:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/b7606ac2e73c48fc3c762c99ca373c62/transformed/window-java-1.2.0/AndroidManifest.xml:19:5-44
+MERGED from [androidx.window:window-java:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/b7606ac2e73c48fc3c762c99ca373c62/transformed/window-java-1.2.0/AndroidManifest.xml:19:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/adriang/.gradle/caches/8.9/transforms/1d18788df5e7c829dcc4049cf598cc90/transformed/activity-ktx-1.8.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.1] /Users/adriang/.gradle/caches/8.9/transforms/1d18788df5e7c829dcc4049cf598cc90/transformed/activity-ktx-1.8.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.8.1] /Users/adriang/.gradle/caches/8.9/transforms/ddee483093d25ba0d410041303b2c569/transformed/activity-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.1] /Users/adriang/.gradle/caches/8.9/transforms/ddee483093d25ba0d410041303b2c569/transformed/activity-1.8.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/9ccafaeac6b36aa5e2a5a01ddc0bd909/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/9ccafaeac6b36aa5e2a5a01ddc0bd909/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/2eca278f019a72efa3674d7c42675457/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/2eca278f019a72efa3674d7c42675457/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/4bd07934e222d78df9822a369c9df895/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/4bd07934e222d78df9822a369c9df895/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/4ad9e3da96ff72bf5853c69af2aa6cd4/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/4ad9e3da96ff72bf5853c69af2aa6cd4/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/43bbd090060a7f8c6d358c8ee4596ee4/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/43bbd090060a7f8c6d358c8ee4596ee4/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/643d5eaa8c069f9d743ad705251ae0c9/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/643d5eaa8c069f9d743ad705251ae0c9/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/77ac21cc579e0140d8e3818ccf9d32ec/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/77ac21cc579e0140d8e3818ccf9d32ec/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/a4afeb7eb332d4292740b95bb8f55292/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/a4afeb7eb332d4292740b95bb8f55292/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/76654c40842aabab124dad7d095f51c4/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/76654c40842aabab124dad7d095f51c4/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/a745b23fd5485bd33aca0fa59d4e9a32/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/a745b23fd5485bd33aca0fa59d4e9a32/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/e21effe04864157a4313f6e0f1851d80/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/e21effe04864157a4313f6e0f1851d80/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/218563cf92c0f887f5e3204f4463239e/transformed/appcompat-resources-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/218563cf92c0f887f5e3204f4463239e/transformed/appcompat-resources-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/8beb512a5cf9dfdcb5d3cc4ffc417ec6/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/8beb512a5cf9dfdcb5d3cc4ffc417ec6/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/28e6cff162a49dc1b09fda58fda7f021/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/28e6cff162a49dc1b09fda58fda7f021/transformed/coordinatorlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/fee7d4851204f2b3ac54e7ea70cf24f3/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/fee7d4851204f2b3ac54e7ea70cf24f3/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/adriang/.gradle/caches/8.9/transforms/25fbfa8fc37fb02d5f451fbb18fc041a/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.4.1] /Users/adriang/.gradle/caches/8.9/transforms/25fbfa8fc37fb02d5f451fbb18fc041a/transformed/transition-1.4.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/317458b1e52f2a86a290a3f9baa35f67/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/317458b1e52f2a86a290a3f9baa35f67/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/6bf28d543032f2701e73610284063062/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/adriang/.gradle/caches/8.9/transforms/6bf28d543032f2701e73610284063062/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/28f7371a898b8ccedfa6d20fade2b739/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/28f7371a898b8ccedfa6d20fade2b739/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/6c35dccb1d7aa3b91ba4410312aed6ab/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/6c35dccb1d7aa3b91ba4410312aed6ab/transformed/asynclayoutinflater-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/8a09d3037748ac02a92cec8b23e22054/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/8a09d3037748ac02a92cec8b23e22054/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/5287a1947e1d61490800ba56f0b8823e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/5287a1947e1d61490800ba56f0b8823e/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/76c61073df492809e5a6d8a60605817d/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/adriang/.gradle/caches/8.9/transforms/76c61073df492809e5a6d8a60605817d/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/8f5acfd8d0e44700ed8ccd39500971ee/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/8f5acfd8d0e44700ed8ccd39500971ee/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/972d6bc77c680f138144151ff787c9f7/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/972d6bc77c680f138144151ff787c9f7/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/a796c2cf61e7737f6edfd768f1a9ec4e/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/a796c2cf61e7737f6edfd768f1a9ec4e/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/4323f0bd2b5c8b58a612b146814cc29e/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/4323f0bd2b5c8b58a612b146814cc29e/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/15f03405889fc1cddb4c609915e182ef/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.3] /Users/adriang/.gradle/caches/8.9/transforms/15f03405889fc1cddb4c609915e182ef/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/adriang/.gradle/caches/8.9/transforms/854c77f765a900cf5f899093ca1feee9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/adriang/.gradle/caches/8.9/transforms/854c77f765a900cf5f899093ca1feee9/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/60106446219b5fd3710ecb6293b779f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/60106446219b5fd3710ecb6293b779f2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/f0768d185743e2a6f48f16160d79234c/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/f0768d185743e2a6f48f16160d79234c/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/c6b92813cf29473dcbd8de2b44ea045a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/c6b92813cf29473dcbd8de2b44ea045a/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/be13fab6fd63c11d41811b1c23b4d631/transformed/core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.window.extensions.core:core:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/be13fab6fd63c11d41811b1c23b4d631/transformed/core-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/07518e242617a75b5f08e2a40db8758a/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/07518e242617a75b5f08e2a40db8758a/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/e19d9327f140d8ab3287117d572f2929/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/e19d9327f140d8ab3287117d572f2929/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/a49581413201983ea371b4dd5a907e31/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/adriang/.gradle/caches/8.9/transforms/a49581413201983ea371b4dd5a907e31/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/adriang/.gradle/caches/8.9/transforms/7c0d445bec9053ddc281d44a6160dd5b/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/adriang/.gradle/caches/8.9/transforms/7c0d445bec9053ddc281d44a6160dd5b/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/adriang/AndroidStudioProjects/practica/android/app/src/debug/AndroidManifest.xml
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.2.0] /Users/adriang/.gradle/caches/8.9/transforms/33b40d3ace6ad23fc52453b31c20660c/transformed/window-1.2.0/AndroidManifest.xml:27:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#icu.adri_web.practica.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#icu.adri_web.practica.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/adriang/.gradle/caches/8.9/transforms/b0c85e4068700714cc4671ad816708c4/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/8f5acfd8d0e44700ed8ccd39500971ee/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/adriang/.gradle/caches/8.9/transforms/8f5acfd8d0e44700ed8ccd39500971ee/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /Users/adriang/.gradle/caches/8.9/transforms/c7072ad909059af694f31defc5b3d9fb/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/adriang/.gradle/caches/8.9/transforms/db9419e9ac66baf46afb6fb0b694b6cb/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

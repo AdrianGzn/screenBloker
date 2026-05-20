@@ -1,0 +1,91 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter --no-color run --machine --track-widget-creation --device-id=macos --start-paused --dart-define=flutter.inspector.structuredErrors=true --devtools-server-address=http://127.0.0.1:9100 lib/main.dart
+
+## exception
+
+ProcessPackageException: ProcessException: Failed to find "/opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dartaotruntime" in the search path.
+  Command: /opt/homebrew/share/flutter/bin/cache/dart-sdk/bin/dartaotruntime 
+
+```
+#0      LocalProcessManager.start (package:process/src/interface/local_process_manager.dart:56:7)
+#1      ErrorHandlingProcessManager.start.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:654:26)
+#2      _run (package:flutter_tools/src/base/error_handling_io.dart:514:20)
+#3      ErrorHandlingProcessManager.start (package:flutter_tools/src/base/error_handling_io.dart:652:12)
+#4      DefaultResidentCompiler._compile (package:flutter_tools/src/compile.dart:986:37)
+#5      DefaultResidentCompiler._recompile (package:flutter_tools/src/compile.dart:863:14)
+#6      _RecompileRequest._run (package:flutter_tools/src/compile.dart:440:84)
+#7      _CompilationRequest.run (package:flutter_tools/src/compile.dart:413:30)
+#8      DefaultResidentCompiler._handleCompilationRequest (package:flutter_tools/src/compile.dart:914:23)
+#9      _rootRunUnary (dart:async/zone_root.dart:48:47)
+#10     _CustomZone.runUnary (dart:async/zone.dart:733:19)
+#11     _CustomZone.runUnaryGuarded (dart:async/zone.dart:633:7)
+#12     _BufferingStreamSubscription._sendData (dart:async/stream_impl.dart:381:11)
+#13     _DelayedData.perform (dart:async/stream_impl.dart:573:14)
+#14     _PendingEvents.handleNext (dart:async/stream_impl.dart:678:11)
+#15     _PendingEvents.schedule.<anonymous closure> (dart:async/stream_impl.dart:649:7)
+#16     _rootRun (dart:async/zone_root.dart:27:47)
+#17     _CustomZone.run (dart:async/zone.dart:726:19)
+#18     _CustomZone.runGuarded (dart:async/zone.dart:625:7)
+#19     _CustomZone.bindCallbackGuarded.<anonymous closure> (dart:async/zone.dart:666:23)
+#20     _rootRun (dart:async/zone_root.dart:35:13)
+#21     _CustomZone.run (dart:async/zone.dart:726:19)
+#22     _CustomZone.runGuarded (dart:async/zone.dart:625:7)
+#23     _CustomZone.bindCallbackGuarded.<anonymous closure> (dart:async/zone.dart:666:23)
+#24     _microtaskLoop (dart:async/schedule_microtask.dart:40:35)
+#25     _startMicrotaskLoop (dart:async/schedule_microtask.dart:49:5)
+#26     _runPendingImmediateCallback (dart:isolate-patch/isolate_patch.dart:127:13)
+#27     _RawReceivePort._handleMessage (dart:isolate-patch/isolate_patch.dart:193:5)
+```
+
+## flutter doctor
+
+```
+[✓] Flutter (Channel stable, 3.44.0, on macOS 15.6 24G84 darwin-arm64, locale es-ES) [97ms]
+    • Flutter version 3.44.0 on channel stable at /opt/homebrew/share/flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision 559ffa3f75 (4 days ago), 2026-05-15 14:13:13 -0700
+    • Engine revision 4c525dac5e
+    • Dart version 3.12.0
+    • DevTools version 2.57.0
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[✓] Android toolchain - develop for Android devices (Android SDK version 36.1.0) [7,3s]
+    • Android SDK at /Users/adriang/Library/Android/sdk
+    • Emulator version 36.5.10.0 (build_id 15081367) (CL:N/A)
+    • Platform android-36.1, build-tools 36.1.0
+    • ANDROID_HOME = /Users/adriang/Library/Android/sdk
+    • Java binary at: /Applications/Android Studio.app/Contents/jbr/Contents/Home/bin/java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 21.0.10+-117844308-b1163.108)
+    • All Android licenses accepted.
+
+[!] Xcode - develop for iOS and macOS [53ms]
+    ✗ Xcode installation is incomplete; a full installation is necessary for iOS and macOS development.
+      Download at: https://developer.apple.com/xcode/
+      Or install Xcode via the App Store.
+      Once installed, run:
+        sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer
+        sudo xcodebuild -runFirstLaunch
+    ! CocoaPods not installed.
+        CocoaPods is a package manager for iOS or macOS platform code.
+        Without CocoaPods, plugins will not work on iOS or macOS.
+        For more info, see https://flutter.dev/to/platform-plugins
+      For installation instructions, see https://guides.cocoapods.org/using/getting-started.html#installation
+
+[✓] Chrome - develop for the web [27ms]
+    • Chrome at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+
+[✓] Connected device (2 available) [86ms]
+    • macOS (desktop) • macos  • darwin-arm64   • macOS 15.6 24G84 darwin-arm64
+    • Chrome (web)    • chrome • web-javascript • Google Chrome 148.0.7778.168
+
+[✓] Network resources [433ms]
+    • All expected network resources are available.
+
+! Doctor found issues in 1 category.
+```
