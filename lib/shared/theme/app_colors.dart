@@ -2,19 +2,19 @@ import 'package:flutter/material.dart';
 
 abstract class AppColors {
   // Primary brand
-  static const Color primary = Color(0xFF6C63FF);
-  static const Color primaryLight = Color(0xFF9D97FF);
-  static const Color primaryDark = Color(0xFF3D35CC);
+  static const Color primary = Color(0xFF1976D2);
+  static const Color primaryLight = Color(0xFF42A5F5);
+  static const Color primaryDark = Color(0xFF0D47A1);
 
   // Background
-  static const Color background = Color(0xFF0D0D1A);
-  static const Color surface = Color(0xFF1A1A2E);
-  static const Color surfaceElevated = Color(0xFF252540);
+  static const Color background = Color(0xFF040A14);
+  static const Color surface = Color(0xFF0B1421);
+  static const Color surfaceElevated = Color(0xFF131F30);
 
   // Text
   static const Color textPrimary = Color(0xFFFFFFFF);
-  static const Color textSecondary = Color(0xFFB0AECB);
-  static const Color textHint = Color(0xFF6B6987);
+  static const Color textSecondary = Color(0xFFB0BEC5);
+  static const Color textHint = Color(0xFF78909C);
 
   // Status
   static const Color success = Color(0xFF4CAF50);
@@ -23,13 +23,13 @@ abstract class AppColors {
 
   // Gradient stops
   static const List<Color> backgroundGradient = [
-    Color(0xFF0D0D1A),
-    Color(0xFF1A1040),
+    Color(0xFF040A14),
+    Color(0xFF0A1B35),
   ];
 
   static const List<Color> primaryGradient = [
-    Color(0xFF6C63FF),
-    Color(0xFF9D54FF),
+    Color(0xFF1E88E5),
+    Color(0xFF1565C0),
   ];
 
   // Glass card

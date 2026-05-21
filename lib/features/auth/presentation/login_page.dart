@@ -41,17 +41,30 @@ class _LoginPageState extends State<LoginPage>
     widget.viewModel.addListener(_onStatusChange);
   }
 
+  @override
+  void didUpdateWidget(LoginPage oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.viewModel != widget.viewModel) {
+      oldWidget.viewModel.removeListener(_onStatusChange);
+      widget.viewModel.addListener(_onStatusChange);
+    }
+  }
+
   void _onStatusChange() {
     final vm = widget.viewModel;
     if (vm.status == LoginStatus.success && vm.user != null) {
-      Navigator.of(context).pushReplacement(
-        PageRouteBuilder(
-          pageBuilder: (context, anim1, anim2) => HomePage(user: vm.user!),
-          transitionsBuilder: (context, anim, secondaryAnim, child) =>
-              FadeTransition(opacity: anim, child: child),
-          transitionDuration: const Duration(milliseconds: 600),
-        ),
-      );
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) {
+          Navigator.of(context).pushReplacement(
+            PageRouteBuilder(
+              pageBuilder: (context, anim1, anim2) => HomePage(user: vm.user!),
+              transitionsBuilder: (context, anim, secondaryAnim, child) =>
+                  FadeTransition(opacity: anim, child: child),
+              transitionDuration: const Duration(milliseconds: 600),
+            ),
+          );
+        }
+      });
     }
   }
 
